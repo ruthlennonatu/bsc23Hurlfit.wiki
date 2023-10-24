@@ -1,4 +1,4 @@
-# Week 5: Node JS
+# Week 5: Node JS (Calvin Harvey)
 
 This week I looked into the Node JS framework.
 Node.js is an open source runtime environment that allows a developer to run JavaScript code on a web browser.
