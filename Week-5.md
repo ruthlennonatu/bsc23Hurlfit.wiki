@@ -8,3 +8,6 @@ It is for these reasons I've laid out that I recommend we use Node.js when creat
 
 ## Links
 https://nodejs.org/en/about
+
+## Issue Handled
+Developer: Connecting login page to database #21
