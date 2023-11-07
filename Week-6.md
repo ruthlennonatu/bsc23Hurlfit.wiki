@@ -12,7 +12,7 @@ https://www.geeksforgeeks.org/express-js/
 
 https://expressjs.com/en/4x/api.html
 
-#Week 6 : Aaron Bonner
+# Week 6 : Aaron Bonner
 # Git hub actions test
 Added a git-hub action to the workflow.
 ## Workflow
