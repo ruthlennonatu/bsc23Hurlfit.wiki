@@ -10,3 +10,4 @@ Selenium is a popular open source tool used to automation the test carried on th
 •	Selenium IDE: this tool does not require any additional setup but can be added as a plugin on the browser. It records a user’s actions in the browser using existing Selenium commands, with parameters defined by the context of each element. It provides an excellent way to learn Selenium syntax. It’s available for Google Chrome, Mozilla Firefox, and Microsoft Edge.
 •	Selenium web driver: WebDriver drives a browser natively, as a user would, either locally or on a remote machine using the Selenium server, marks a leap forward in terms of browser automation. Selenium WebDriver refers to both the language bindings and the implementations of the individual browser controlling code. This is commonly referred to as just WebDriver.
 
+Link: https://www.selenium.dev/documentation/
