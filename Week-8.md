@@ -4,8 +4,8 @@
 1.	What is it?
 Selenium is a popular open source tool used to automation the test carried on the web browser. Multiple languages such as java, python etc. can be used to create selenium test scripts. It only allows testing of web applications only. Selenium is widely used for web application testing and automating repetitive tasks in web development. It's an essential tool for ensuring the functionality and reliability of web applications across different browsers and platforms.
 
-2.	Various tools available in selenium:
-•	Selenium remote control (RC): enables the writing of automation test scripts in various languages such as java, c#, python etc., to build complex tests such as reading and writing, email the results etc. It is hardly used today as the web driver offers more powerful features.
+2.Various tools available in selenium:
+•Selenium remote control (RC): enables the writing of automation test scripts in various languages such as java, c#, python etc., to build complex tests such as reading and writing, email the results etc. It is hardly used today as the web driver offers more powerful features.
 •	Selenium grid: it is a proxy server that enables running tests in parallel on several machines. Commands are routed to the remote web browser instances and one server acts as the hub. The hub is responsible for conducting the tests.
 •	Selenium IDE: this tool does not require any additional setup but can be added as a plugin on the browser. It records a user’s actions in the browser using existing Selenium commands, with parameters defined by the context of each element. It provides an excellent way to learn Selenium syntax. It’s available for Google Chrome, Mozilla Firefox, and Microsoft Edge.
 •	Selenium web driver: WebDriver drives a browser natively, as a user would, either locally or on a remote machine using the Selenium server, marks a leap forward in terms of browser automation. Selenium WebDriver refers to both the language bindings and the implementations of the individual browser controlling code. This is commonly referred to as just WebDriver.
