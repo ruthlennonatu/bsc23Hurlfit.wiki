@@ -1,6 +1,6 @@
-#Ansh 
+# Ansh 
 
-##Selenium 
+## Selenium 
 1.	What is it?
 Selenium is a popular open source tool used to automation the test carried on the web browser. Multiple languages such as java, python etc. can be used to create selenium test scripts. It only allows testing of web applications only. Selenium is widely used for web application testing and automating repetitive tasks in web development. It's an essential tool for ensuring the functionality and reliability of web applications across different browsers and platforms.
 
