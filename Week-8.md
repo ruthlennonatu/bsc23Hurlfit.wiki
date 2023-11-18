@@ -13,3 +13,6 @@ Selenium is a popular open source tool used to automation the test carried on th
 Link: https://www.selenium.dev/documentation/
 
 # Calvin Harvey
+## Sign-Up Functionality
+This week for my first push I add the functionality for the user to sign up to the app.
+The users details will then be added to the Mongo Database and will then allow the user to login using the details they supplied.
