@@ -14,5 +14,11 @@ Link: https://www.selenium.dev/documentation/
 
 # Calvin Harvey
 ## Sign-Up Functionality
+
 This week for my first push I add the functionality for the user to sign up to the app.
 The users details will then be added to the Mongo Database and will then allow the user to login using the details they supplied.
+
+## Security Policy
+
+For my second push this week I decided to add our security policy document to the repo. This document outlines the steps and procedures we as a team 
+go about solving and resolving any new or existing security vulnerabilities.
