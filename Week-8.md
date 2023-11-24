@@ -22,3 +22,7 @@ The users details will then be added to the Mongo Database and will then allow t
 
 For my second push this week I decided to add our security policy document to the repo. This document outlines the steps and procedures we as a team 
 go about solving and resolving any new or existing security vulnerabilities.
+
+# Aaron Bonner
+## Performance Testing
+When it comes to choosing a tool for performance testing there are many different good JavaScript ones. Apache Jmeter, Gatling, Loadrunner and more. Although Selenium is being used, it is not generally not advised use it for performance testing as it is not optimized for the job and unlikely to get good results.
