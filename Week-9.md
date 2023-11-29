@@ -4,6 +4,16 @@
 
 This week for my first push I completed the final functionality requirements for the app including add users to session only if they exist in the database and I added the overall sign-up functionality.
 
+## SonarQube
+
+SonarQube is a popular code performance tool that can be implemented into our repository to help guarantee a certain  level of coding.
+Due to its performance quality checking ability along with its quality standards I believe it would be beneficial to add SonarQube to our project.
+
+Useful Links:
+https://www.sonarsource.com/open-source-editions/sonarqube-community-edition/?gads_campaign=SQ-Hroi-PMax&gads_ad_group=Global&gads_keyword=&gad_source=1&gclid=EAIaIQobChMI1O3iu47pggMV9olQBh0NggNzEAAYASAAEgIy9PD_BwE
+
+https://docs.sonarsource.com/sonarqube/latest/setup-and-upgrade/install-the-server/introduction/ 
+
 # Aaron Bonner
 For this weeks pushes will be focusing on adding performance testing to github actions.
 
