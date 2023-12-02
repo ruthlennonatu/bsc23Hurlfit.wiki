@@ -26,3 +26,9 @@ go about solving and resolving any new or existing security vulnerabilities.
 # Aaron Bonner
 ## Performance Testing
 When it comes to choosing a tool for performance testing there are many different good JavaScript ones. Apache Jmeter, Gatling, Loadrunner and more. Although Selenium is being used, it is not generally not advised use it for performance testing as it is not optimized for the job and unlikely to get good results.
+
+# Week 8: Automated Documentation - Gareth Craig
+
+Having now spent a week researching into what is the best way to create automated documentation that is versatile and easy for the team to understand, I have come to the conclusion that we should use Sphinx. Sphinx has a functionality for a varying amount of "domains". This means that they can generate documentation from Python, HTML, JavaScript and many other languages either by native design, or with the help if third party extensions. The link below takes you to the docs page where there are loads of information on how to either get started, what domains are supported and how to deploy automatically using their commands, which I will create a GitHub action for in order to automate it.
+
+https://www.sphinx-doc.org/en/master/usage/quickstart.html#setting-up-the-documentation-sources
