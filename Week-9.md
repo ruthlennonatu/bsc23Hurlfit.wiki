@@ -28,3 +28,7 @@ https://jmeter.apache.org/
 https://sarkershantonu.github.io/2015/07/01/javascript-in-jmeter-bsf-jsr223/
 
 https://mochajs.org/#getting-started
+
+# Week 9: Automated Documentation with Sphinx - Gareth Craig
+
+I am still currently implementing the automated documentation with Sphinx. It is proving a more challenging task that I had initially assumed, but the end result seems very promising. 
