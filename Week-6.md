@@ -19,3 +19,7 @@ Added a git-hub action to the workflow.
 **Workflow:**is a configurable automated process that will run one or more jobs. Workflows are defined by a YAML file checked in to your repository and will run when triggered by an event in your repository, or they can be triggered manually, or at a defined schedule.
 ### Links
 Here is a tutorial for actions: https://docs.github.com/en/actions
+
+# Week 6: Furthering GitHub Actions - Gareth Craig
+
+I moved onto creating the actions that will force devs to upload from their test branch into "development", then from "development" into the "staging" branch and only then once all the checks have been completed on them branches will the user be able to move the "staging" branch into the main/production branch.
