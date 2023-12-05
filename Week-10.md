@@ -4,6 +4,7 @@
 K6 is an open-source testing tool that specialises in running performance tests. It is capable of simulating traffic on an application and testing the reliability of backend services such as API's. I am recommending that we use K6 for our performance testing as its functionality can be performed locally and does not require the use of external sites.
 
 The following is a list of useful link to the tools documentation:
+
 https://k6.io/docs/
 
 https://k6.io/open-source/ 
